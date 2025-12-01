@@ -1,0 +1,156 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slider de Viagens & Depoimentos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+  <header>
+    <img class="logo" src="logo.png" alt="Logo da Agência de Viagens" />
+
+    <div class="botoes_cab">
+      <button id="btn-home">Home</button>
+      <button id="btn-claro">Claro</button>
+      <button id="btn-escuro">Escuro</button>
+    </div>
+  </header>
+
+  <section class="carrossel">
+    <div class="slider-container">
+      <div class="slider-header" id="slider-title">Caribe</div>
+      <div class="slider-main" id="slider-main">
+        <!-- Slide 1 -->
+        <div class="slide">
+          <img src="caribe.jpg" alt="Caribe" />
+          <div class="depoimento"><p>“O mar cristalino e os coqueiros do Caribe me trouxeram paz e aventura.”</p></div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="slide">
+          <img src="australia.jpg" alt="Austrália" />
+          <div class="depoimento"><p>“A costa australiana é de tirar o fôlego — praias, recifes e natureza intensa.”</p></div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="slide">
+          <img src="italia.jpg" alt="Itália" />
+          <div class="depoimento"><p>“Itália me encantou com sua cultura, gastronomia e paisagens históricas.”</p></div>
+        </div>
+        <!-- Slide 4 -->
+        <div class="slide">
+          <img src="brasil.jpg" alt="Brasil" />
+          <div class="depoimento"><p>“O calor humano, florestas e praias brasileiras são pura energia.”</p></div>
+        </div>
+        <!-- Slide 5 -->
+        <div class="slide">
+          <img src="alemanha.jpg" alt="Alemanha" />
+          <div class="depoimento"><p>“Castelos, vilarejos e cultura vibrante — a Alemanha surpreendeu meus sentidos.”</p></div>
+        </div>
+      </div>
+      <!--Botões de seta-->
+      <button class="nav-button nav-left" id="btn-left">&#9664;</button>
+      <button class="nav-button nav-right" id="btn-right">&#9654;</button>
+      <!--Botões tipo radio-->
+      <div class="radio-buttons" id="radio-buttons">
+        <input type="radio" name="slider-radio" id="radio-0" checked />
+        <input type="radio" name="slider-radio" id="radio-1" />
+        <input type="radio" name="slider-radio" id="radio-2" />
+        <input type="radio" name="slider-radio" id="radio-3" />
+        <input type="radio" name="slider-radio" id="radio-4" />
+      </div>
+    </div>
+  </section>
+
+  <section class="pacotes">
+    <h2>Pacotes de Viagem</h2>
+    <div class="pacotes-container">
+      <div class="pacote">
+        <h3>Caribe</h3>
+        <p>7 noites em resort all inclusive.</p>
+        <p><strong>R$ 6.500</strong></p>
+      </div>
+      <div class="pacote">
+        <h3>Austrália</h3>
+        <p>10 noites em Sydney com city tour.</p>
+        <p><strong>R$ 12.900</strong></p>
+      </div>
+      <div class="pacote">
+        <h3>Itália</h3>
+        <p>8 noites em Roma, Florença e Veneza.</p>
+        <p><strong>R$ 9.800</strong></p>
+      </div>
+      <div class="pacote">
+        <h3>Brasil</h3>
+        <p>5 noites no Rio de Janeiro com passeio pelo Cristo Redentor.</p>
+        <p><strong>R$ 3.200</strong></p>
+      </div>
+      <div class="pacote">
+        <h3>Alemanha</h3>
+        <p>7 noites em Berlim e Munique, incluindo castelos da Baviera.</p>
+        <p><strong>R$ 8.700</strong></p>
+      </div>
+    </div>
+  </section>
+  <script src="script.js"></script>
+
+  <div class="formulario">
+    <p>Já fez alguma das viagens? Se sim, responda o nosso formulário, por favor.</p><br>
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required />
+
+      <label for="idade">Data de Nascimento</label>
+      <input type="date" id="idade" name="idade" required />
+
+      <label for="genero">Gênero</label>
+      <select id="genero" name="genero" required>
+        <option value="">Selecione</option>
+        <option value="masculino">Masculino</option>
+        <option value="feminino">Feminino</option>
+        <option value="n">Não declarar</option>
+      </select>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="destino">Destino Visitado:</label>
+
+      <div class="opcao">
+        <input type="checkbox" name="destino" value="caribe"> Caribe
+        <input type="checkbox" name="destino" value="australia"> Austrália
+        <input type="checkbox" name="destino" value="italia"> Itália
+        <input type="checkbox" name="destino" value="brasil"> Brasil
+        <input type="checkbox" name="destino" value="alemanha"> Alemanha
+      </div>
+
+      <label for="volt">Quanto você está com vontade de viajar novamente?</label>
+      <input type="range" id="volt" name="volt" min="0" max="200" />
+
+      <label for="avaliacao">Avaliação das Viagem:</label>
+      <div class="opcao">
+        <input type="radio" name="avaliacao" value="Excelente"> Excelente
+        <input type="radio" name="avaliacao" value="Bom"> Bom
+        <input type="radio" name="avaliacao" value="Regular"> Regular
+        <input type="radio" name="avaliacao" value="Ruim"> Ruim
+      </div>
+
+      <label for="comentarios">Comentários Adicionais:</label>
+      <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+    <footer>
+      <div class="criador">
+      <p>Augusto Lima</p>
+      </div>
+      <div class="credito">
+        Imagens por <a href="https://www.freepik.com/" target="_blank">Freepik</a> e <a href="https://www.pexels.com/pt-br/"target="_blank">Pexels</a>
+      </div>
+    </footer>
+  </body>
+</html>
+
+
+
